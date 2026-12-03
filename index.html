@@ -53,6 +53,8 @@
     font-size: 18px; letter-spacing: .06em;
   }
   .button:hover { background: #a82424; }
+  .button + .button { margin-left: 10px; }
+  @media (max-width: 560px) { .button + .button { margin: 12px 0 0; } }
   .button.disabled { background: #4a3a2a; color: #bba98a; cursor: default; }
   .small { font-size: 15px; color: #bba98a; margin-top: 14px; }
 
@@ -96,8 +98,9 @@
   <h1>Call of the Queen!</h1>
   <p class="subtitle">Gentle Warfare</p>
   <p class="tagline">A first-person sword-and-flintlock brawler for you and your friends. Parry the cutlass, save your one shot, and duel your way across a freshly drawn map every match.</p>
-  <span class="button disabled" id="download">Download coming soon</span>
-  <p class="small">Windows 10 &amp; 11 · LAN multiplayer</p>
+  <a class="button" href="play/">Play in your browser</a>
+  <span class="button disabled" id="download">Windows download coming soon</span>
+  <p class="small">Browser: peer-to-peer with join codes · Windows 10 &amp; 11: LAN multiplayer</p>
 </header>
 
 <main class="wrap">
@@ -126,6 +129,18 @@
       <div class="card"><h3>Rapier</h3><p>A longer lunge for those with a lighter touch. Found on the map.</p></div>
       <div class="card"><h3>Health</h3><p>Pickups around the map patch you up between fights.</p></div>
     </div>
+  </section>
+
+  <section id="browser">
+    <h2>Playing in the browser</h2>
+    <p class="lead">Browser players connect straight to each other, with no server in between. Instead of a game list, you swap two codes:</p>
+    <ol>
+      <li><b>Host:</b> click Host a game, then Open lobby. You land in the lobby.</li>
+      <li><b>Joiner:</b> click Join a game and copy your <b>join code</b>. Send it to the host (any chat works).</li>
+      <li><b>Host:</b> paste it under "Let a player in", click Make reply, and send the <b>reply code</b> back.</li>
+      <li><b>Joiner:</b> paste the reply code and click Connect. Repeat for each player.</li>
+    </ol>
+    <p class="lead">Use a desktop browser like Chrome, Edge or Firefox. Browser players play with other browser players; the Windows version plays over LAN. Some strict networks (certain school, work or mobile connections) block direct connections. If a code swap doesn't connect, try another network.</p>
   </section>
 
   <section id="controls">
